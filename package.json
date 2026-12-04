@@ -1,6 +1,6 @@
 {
   "name": "webdevgym-electron",
-  "version": "0.17.15",
+  "version": "0.17.16",
   "description": "Desktop edition of the WebDevGym learning workspace",
   "author": "kernix01",
   "desktopName": "WebDevGym",

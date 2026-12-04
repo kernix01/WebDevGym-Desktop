@@ -22,7 +22,7 @@
     "desktop:build:arch": "npm run prepare:editor && node tools/build-desktop.cjs --pacman-only",
     "sync:web": "node tools/sync-web.cjs",
     "test": "npm run test:desktop",
-    "test:desktop": "node tools/test-code-editor.cjs && node tools/test-diagnostics.cjs && node tools/test-device-sync.cjs && node tools/test-electron-shell.cjs && node tools/test-desktop-services.cjs && node tools/test-vsix-extensions.cjs",
+    "test:desktop": "node tools/validate-curriculum-quality.cjs && node tools/test-code-editor.cjs && node tools/test-diagnostics.cjs && node tools/test-device-sync.cjs && node tools/test-electron-shell.cjs && node tools/test-desktop-services.cjs && node tools/test-vsix-extensions.cjs",
     "test:smoke": "npm run prepare:editor && node tools/smoke-electron.cjs"
   },
   "devDependencies": {
